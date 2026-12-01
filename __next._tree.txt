@@ -3,4 +3,4 @@
 :HL["/_next/static/media/edc92f5080bab07a-s.p.1pg2nifvadz06.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/img/daudi.png","image"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"AbIzjT9643BZ421PPK57X","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"Q83BCBF10PYLF27GachOx","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
